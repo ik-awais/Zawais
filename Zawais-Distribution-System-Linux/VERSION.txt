@@ -1,0 +1,4 @@
+Awais × Zain Distribution System
+Version: 1.1.0
+Build date: 2026-11-28
+Offline local desktop release source

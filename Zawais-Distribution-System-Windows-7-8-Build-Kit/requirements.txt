@@ -1,0 +1,2 @@
+# No third-party Python packages are required for normal application use.
+# Optional MDB migration requires the OS-level mdbtools package.

@@ -1,2 +1,0 @@
-# No third-party Python packages are required.
-# Python standard library only: tkinter, sqlite3, hashlib, pathlib, etc.
